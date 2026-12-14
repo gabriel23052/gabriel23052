@@ -36,7 +36,7 @@ Interface desenvolvida para um totem digital touchscreen, com foco em usabilidad
 
 ## 📍 Onde me encontrar
 
-- _Portfólio_: https://gabrielpereiradev.vercel.app/
+- _Portfólio_: https://www.gabrielpereira.dev.br
 - _LinkedIn_: https://linkedin.com/in/gabriel23052
 - _E-mail_: gabrielggp2002@gmail.com
 - _Telefone / WhatsApp_: +55 (51) 99546-5290
