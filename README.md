@@ -4,7 +4,7 @@
 
 # Olá, meu nome é Gabriel 👋
 
-![Dev Front-end](https://img.shields.io/badge/Dev-Front--end-ff3633?style=for-the-badge) [![Portfólio](https://img.shields.io/badge/portf%C3%B3lio-black?style=for-the-badge&logo=vercel)](https://gabrielpereiradev.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge)](https://linkedin.com/in/gabriel23052)
+![Dev Front-end](https://img.shields.io/badge/Dev-Front--end-ff3633?style=for-the-badge) [![Portfólio](https://img.shields.io/badge/portf%C3%B3lio-black?style=for-the-badge&logo=vercel)](https://www.gabrielpereira.dev.br) [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge)](https://linkedin.com/in/gabriel23052)
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,figma,git,github,java" />
 
@@ -36,7 +36,7 @@ Interface desenvolvida para um totem digital touchscreen, com foco em usabilidad
 
 ## 📍 Onde me encontrar
 
-- _Portfólio_: https://gabrielpereiradev.vercel.app/
+- _Portfólio_: https://www.gabrielpereira.dev.br
 - _LinkedIn_: https://linkedin.com/in/gabriel23052
 - _E-mail_: gabrielggp2002@gmail.com
 - _Telefone / WhatsApp_: +55 (51) 99546-5290
